@@ -11,6 +11,6 @@ Download the repository, Open **Visual Studio** and create a new **Empty Project
 
 ### For CLI users
 ```bash
-g++ project pf.cpp mygraphics.cpp myconsole.cpp -o game
+g++ "project pf.cpp" mygraphics.cpp myconsole.cpp -o game
 ./game
 ```
