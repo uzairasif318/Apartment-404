@@ -1,6 +1,6 @@
 # Apartment 404: The Lurking Suspect
 A short murder mystery game designed by students.
-Set in 1889, a murder has taken place in Apartment-404. Play as Detective Inshal: sneak past a lurking suspect, collect evidence and uncover the suspect's identity.
+Set in 1889, a murder has taken place in Apartment-404. Play as Detective Inshal: sneak past a lurking suspect, indulge in mini-puzzles, collect evidence and uncover the suspect's identity.
 
 **Files:**
 * project pf.cpp – Main game
